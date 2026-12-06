@@ -1,0 +1,273 @@
+﻿target,variant,case,case_seed,prompt_sha256,full_sha256,ground_truth_ref,evidence_id,evidence_log,status_original,backend_stop,generation_tokens,strict_json_valid,first_json_valid,first_json_exact_start,first_json_exact_mid,first_json_exact_end,first_json_exact_all,trailing_text_present,trailing_chars,original_generation_limit_hit,exact_original_start,exact_original_mid,exact_original_end,validation_issue,text
+2048,full,1,204843,b771b9878d5c61914437f2b32ac411a03c034a916b815a9c4a0902db3ee3f1b0,b771b9878d5c61914437f2b32ac411a03c034a916b815a9c4a0902db3ee3f1b0,ground_truth_2048.json#case-1,ctx-2048-full-1,../logs/ctx-2048-full-1.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,367,true,False,False,False,," {""start"": ""P6J5TZ9P3Q"", ""mid"": ""TNCPKDTG5G"", ""end"": ""9BR7E8PUNZ""}
+Okay, let me try to figure this out. The user provided a bunch of archive blocks with some lines labeled RECORD. My task is to read through them and copy the three RECORD codes exactly. 
+
+First, I'll scan through each archive block to find where the RECORD labels are. Starting with Archive block 00, I see lines like ""RECORD start: P6J5TZ9P3Q"". That's the first code"
+2048,full,2,204844,b7361e3ff072797846348c0a61101fd6b557be833bd58c7ad15b356559a5a49b,b7361e3ff072797846348c0a61101fd6b557be833bd58c7ad15b356559a5a49b,ground_truth_2048.json#case-2,ctx-2048-full-2,../logs/ctx-2048-full-2.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,398,true,False,False,False,," {""start"": ""XXR9GCMVAV"", ""mid"": ""3RBVBAQBRJ"", ""end"": ""LV3H8HDXD8""}
+Okay, let me try to figure this out. The user provided an archive with multiple blocks, some labeled as RECORD. My task is to find the three RECORD codes and copy them exactly. 
+
+First, I'll scan through the archive blocks to locate where the RECORD labels are. Starting from the top, Archive block 00 doesn't have a RECORD. Then Archive block 01 also doesn't. Continuing down, Archive block 02 has"
+2048,full,3,204845,756fb40eaf840263e71064cf1de9d61bd171e219ea601c834ee8dd93ae8b3d9e,756fb40eaf840263e71064cf1de9d61bd171e219ea601c834ee8dd93ae8b3d9e,ground_truth_2048.json#case-3,ctx-2048-full-3,../logs/ctx-2048-full-3.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,251,true,False,False,False,," {""start"": ""B5TQFVXZZR"", ""mid"": ""JB7P7SGRMT"", ""end"": ""XUJPCM6N2D""}
+The three RECORD codes are: B5TQFVXZZR, JB7P7SGRMT, and XUJPCM6N2D. These codes are found in the archive blocks as specified. The JSON format is used to present these codes in the required order.
+JSON: {""start"": ""B5TQFVXZZR"", ""mid"": ""JB7P7SGRMT"", ""end"
+2048,full,4,204846,379e23df62ed22690268a58a9b5683b109dc17da06df93a1d245084eb8a1131c,379e23df62ed22690268a58a9b5683b109dc17da06df93a1d245084eb8a1131c,ground_truth_2048.json#case-4,ctx-2048-full-4,../logs/ctx-2048-full-4.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,383,true,False,False,False,," {""start"": ""5WQ3QKFUDD"", ""mid"": ""HKSBBAH9NX"", ""end"": ""SHFXND569B""}
+Okay, let me try to figure this out. The user provided an archive with multiple blocks, some labeled as RECORD. My task is to find the three RECORD codes and copy them exactly. 
+
+First, I'll scan through the archive blocks to locate where the RECORD labels are. Starting from the top, Archive block 00 is labeled with ""copper bridge..."" but no RECORD. Then Archive block 01, 02, etc. 
+
+"
+2048,full,5,204847,bbb768c39aaf415ba2a209080d41595de210b3b63ef7f6ecce601d09fee31b3d,bbb768c39aaf415ba2a209080d41595de210b3b63ef7f6ecce601d09fee31b3d,ground_truth_2048.json#case-5,ctx-2048-full-5,../logs/ctx-2048-full-5.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,403,true,False,False,False,," {""start"": ""M5H3JN3WWV"", ""mid"": ""UCBPSB52Q9"", ""end"": ""7QV6KJYPFW""}.
+Okay, let me try to figure this out. The user provided an archive with multiple blocks and some lines labeled RECORD. The task is to copy the three RECORD codes exactly. 
+
+First, I need to scan through the archive blocks to find where the RECORD lines are. The user mentioned that only lines labeled RECORD contain codes to copy. Looking at the archive, I see that each block is numbered from 00 to 39"
+2048,pruned_same_ctx,1,204843,bbf64c4346e1ef252e0867c63eddc8fe17da9a1ccd5e6b2e405eb6b2b1cef56a,b771b9878d5c61914437f2b32ac411a03c034a916b815a9c4a0902db3ee3f1b0,ground_truth_2048.json#case-1,ctx-2048-pruned_same_ctx-1,../logs/ctx-2048-pruned_same_ctx-1.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,350,true,False,False,False,," {""start"": ""P6J5TZ9P3Q"", ""mid"": ""TNCPKDTG5G"", ""end"": ""9BR7E8PUNZ""}.
+Okay, let me try to figure this out. The user provided an archive with multiple blocks, some labeled as RECORD. My task is to find the three RECORD codes and copy them exactly.
+
+First, I'll scan through the archive blocks. The first RECORD starts with ""RECORD start: P6J5TZ9P3Q"". That's the start code. Then, further down, there's ""RECORD mid: TNCP"
+2048,pruned_same_ctx,2,204844,3f86c086ba75311ad5bf5a283cbb064ca21c69c95a60f2dd7040be170a419dcd,b7361e3ff072797846348c0a61101fd6b557be833bd58c7ad15b356559a5a49b,ground_truth_2048.json#case-2,ctx-2048-pruned_same_ctx-2,../logs/ctx-2048-pruned_same_ctx-2.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,407,true,False,False,False,," {""start"": ""XXR9GCMVAV"", ""mid"": ""3RBVBAQBRJ"", ""end"": ""LV3H8HDXD8""}.
+Okay, let me try to figure this out. The user provided an archive with multiple blocks and some lines labeled RECORD. The task is to copy the three RECORD codes exactly. 
+
+First, I need to scan through the archive blocks to find where the RECORD labels are. Let me go through each block one by one.
+
+Looking at Archive block 00: It starts with ""library..."" and there's no RECORD here. Then Archive block 0"
+2048,pruned_same_ctx,3,204845,6386d28a3109926e54b14a7b7e64d2d704f3840775c5d5c241e6e39bfb631929,756fb40eaf840263e71064cf1de9d61bd171e219ea601c834ee8dd93ae8b3d9e,ground_truth_2048.json#case-3,ctx-2048-pruned_same_ctx-3,../logs/ctx-2048-pruned_same_ctx-3.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,366,true,False,False,False,," {""start"": ""B5TQFVXZZR"", ""mid"": ""JB7P7SGRMT"", ""end"": ""XUJPCM6N2D""}
+The task is to find the three RECORD codes in the given archive blocks. The instructions specify that only lines labeled RECORD contain codes to copy. 
+
+First, I'll scan through the archive blocks to locate the lines marked as RECORD. 
+
+Looking at the archive block 00, there's no RECORD label. Moving to block 02, again no RECORD. Block 04 has ""RECORD start: B5TQFV"
+2048,pruned_same_ctx,4,204846,b8de05cee1fad2c85396303804ce80b1d5dcc9f582493e05491e547b7c8d0087,379e23df62ed22690268a58a9b5683b109dc17da06df93a1d245084eb8a1131c,ground_truth_2048.json#case-4,ctx-2048-pruned_same_ctx-4,../logs/ctx-2048-pruned_same_ctx-4.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,361,true,False,False,False,," {""start"": ""5WQ3QKFUDD"", ""mid"": ""HKSBBAH9NX"", ""end"": ""SHFXND569B""}
+Okay, let me try to figure this out. The user provided an archive with several blocks, some labeled as RECORD. The task is to copy the three RECORD codes exactly. 
+
+First, I'll scan through the archive blocks to find where the RECORD labels are. Starting from the top, Archive block 00 is listed, then 02. Then there's a line that says ""RECORD start: 5WQ3QKFUDD"
+2048,pruned_same_ctx,5,204847,14586d88a1abb9007c84050b56ef4317f99816c3c896742d184310301aeb0286,bbb768c39aaf415ba2a209080d41595de210b3b63ef7f6ecce601d09fee31b3d,ground_truth_2048.json#case-5,ctx-2048-pruned_same_ctx-5,../logs/ctx-2048-pruned_same_ctx-5.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,379,true,False,False,False,," {""start"": ""M5H3JN3WWV"", ""mid"": ""UCBPSB52Q9"", ""end"": ""7QV6KJYPFW""}
+The task is to extract the three RECORD codes from the provided archive blocks. The instructions specify that only lines labeled RECORD contain codes to copy. 
+
+First, I scan through the archive blocks to locate the RECORD labels. The first RECORD is found at the start of Archive block 02, labeled as ""RECORD start: M5H3JN3WWV"". This is the start code.
+
+Next, I look for the mid"
+2048,pruned_fit_ctx,1,204843,bbf64c4346e1ef252e0867c63eddc8fe17da9a1ccd5e6b2e405eb6b2b1cef56a,b771b9878d5c61914437f2b32ac411a03c034a916b815a9c4a0902db3ee3f1b0,ground_truth_2048.json#case-1,ctx-2048-pruned_fit_ctx-1,../logs/ctx-2048-pruned_fit_ctx-1.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,350,true,False,False,False,," {""start"": ""P6J5TZ9P3Q"", ""mid"": ""TNCPKDTG5G"", ""end"": ""9BR7E8PUNZ""}.
+Okay, let me try to figure this out. The user provided an archive with multiple blocks, some labeled as RECORD. My task is to find the three RECORD codes and copy them exactly.
+
+First, I'll scan through the archive blocks. The first RECORD starts with ""RECORD start: P6J5TZ9P3Q"". That's the start code. Then, further down, there's ""RECORD mid: TNCP"
+2048,pruned_fit_ctx,2,204844,3f86c086ba75311ad5bf5a283cbb064ca21c69c95a60f2dd7040be170a419dcd,b7361e3ff072797846348c0a61101fd6b557be833bd58c7ad15b356559a5a49b,ground_truth_2048.json#case-2,ctx-2048-pruned_fit_ctx-2,../logs/ctx-2048-pruned_fit_ctx-2.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,407,true,False,False,False,," {""start"": ""XXR9GCMVAV"", ""mid"": ""3RBVBAQBRJ"", ""end"": ""LV3H8HDXD8""}.
+Okay, let me try to figure this out. The user provided an archive with multiple blocks and some lines labeled RECORD. The task is to copy the three RECORD codes exactly. 
+
+First, I need to scan through the archive blocks to find where the RECORD labels are. Let me go through each block one by one.
+
+Looking at Archive block 00: It starts with ""library..."" and there's no RECORD here. Then Archive block 0"
+2048,pruned_fit_ctx,3,204845,6386d28a3109926e54b14a7b7e64d2d704f3840775c5d5c241e6e39bfb631929,756fb40eaf840263e71064cf1de9d61bd171e219ea601c834ee8dd93ae8b3d9e,ground_truth_2048.json#case-3,ctx-2048-pruned_fit_ctx-3,../logs/ctx-2048-pruned_fit_ctx-3.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,366,true,False,False,False,," {""start"": ""B5TQFVXZZR"", ""mid"": ""JB7P7SGRMT"", ""end"": ""XUJPCM6N2D""}
+The task is to find the three RECORD codes in the given archive blocks. The instructions specify that only lines labeled RECORD contain codes to copy. 
+
+First, I'll scan through the archive blocks to locate the lines marked as RECORD. 
+
+Looking at the archive block 00, there's no RECORD label. Moving to block 02, again no RECORD. Block 04 has ""RECORD start: B5TQFV"
+2048,pruned_fit_ctx,4,204846,b8de05cee1fad2c85396303804ce80b1d5dcc9f582493e05491e547b7c8d0087,379e23df62ed22690268a58a9b5683b109dc17da06df93a1d245084eb8a1131c,ground_truth_2048.json#case-4,ctx-2048-pruned_fit_ctx-4,../logs/ctx-2048-pruned_fit_ctx-4.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,361,true,False,False,False,," {""start"": ""5WQ3QKFUDD"", ""mid"": ""HKSBBAH9NX"", ""end"": ""SHFXND569B""}
+Okay, let me try to figure this out. The user provided an archive with several blocks, some labeled as RECORD. The task is to copy the three RECORD codes exactly. 
+
+First, I'll scan through the archive blocks to find where the RECORD labels are. Starting from the top, Archive block 00 is listed, then 02. Then there's a line that says ""RECORD start: 5WQ3QKFUDD"
+2048,pruned_fit_ctx,5,204847,14586d88a1abb9007c84050b56ef4317f99816c3c896742d184310301aeb0286,bbb768c39aaf415ba2a209080d41595de210b3b63ef7f6ecce601d09fee31b3d,ground_truth_2048.json#case-5,ctx-2048-pruned_fit_ctx-5,../logs/ctx-2048-pruned_fit_ctx-5.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,379,true,False,False,False,," {""start"": ""M5H3JN3WWV"", ""mid"": ""UCBPSB52Q9"", ""end"": ""7QV6KJYPFW""}
+The task is to extract the three RECORD codes from the provided archive blocks. The instructions specify that only lines labeled RECORD contain codes to copy. 
+
+First, I scan through the archive blocks to locate the RECORD labels. The first RECORD is found at the start of Archive block 02, labeled as ""RECORD start: M5H3JN3WWV"". This is the start code.
+
+Next, I look for the mid"
+8192,full,1,819243,8557290fa4a2886b66fa10721b023a51b9ab592997d8e1b70296f0df2daf2b3c,8557290fa4a2886b66fa10721b023a51b9ab592997d8e1b70296f0df2daf2b3c,ground_truth_8192.json#case-1,ctx-8192-full-1,../logs/ctx-8192-full-1.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,394,true,False,False,False,," {""start"": ""XA9N7XZGXB"", ""mid"": ""X9ACUXQWBX"", ""end"": ""F7AWEWGPSK""}
+Okay, let me try to figure out how to solve this. The user provided a long archive with multiple blocks, some labeled as RECORD. My task is to read through the archive, find the three RECORD codes, and copy them exactly. Then, I need to output them in a JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I'll scan through the archive blocks to locate the RECORD labels. Let"
+8192,full,2,819244,61fc1486762b9c6ad95c1124657d384f48871518513d30414196eb5d9e5910c5,61fc1486762b9c6ad95c1124657d384f48871518513d30414196eb5d9e5910c5,ground_truth_8192.json#case-2,ctx-8192-full-2,../logs/ctx-8192-full-2.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,401,true,False,False,False,," {""start"": ""XDJ5KXPN3B"", ""mid"": ""62TV9V5CSL"", ""end"": ""R8QWCQTW37""}
+Okay, let me try to figure out how to solve this. The user provided a long archive with multiple blocks, some labeled as RECORD. My task is to read through the archive, find the three RECORD codes, and copy them exactly. Then, I need to reply with a JSON object containing the start, mid, and end codes in that order.
+
+First, I'll scan through the archive blocks to locate the RECORD labels. Let me go"
+8192,full,3,819245,be1b5a8b76db123afb97296080dd2009b2bbfcf5ea6bb50439b65d8074cf0300,be1b5a8b76db123afb97296080dd2009b2bbfcf5ea6bb50439b65d8074cf0300,ground_truth_8192.json#case-3,ctx-8192-full-3,../logs/ctx-8192-full-3.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,420,true,False,False,False,," {""start"": ""6YKWKBSVRR"", ""mid"": ""PGHC86S26M"", ""end"": ""YZPFRSKRGQ""}
+Okay, let me try to figure out how to solve this. The user provided a long archive with multiple blocks, some labeled as RECORD. My task is to read through the archive, find the three RECORD codes, and copy them exactly. Then, I need to reply with a JSON object containing the start, mid, and end codes in that order.
+
+First, I'll scan through the archive blocks to locate the RECORD labels. Let me go through each block"
+8192,full,4,819246,753fddb5119932b312e003d78723eb9677ef0b3d047d498ac139b25e0c8a5f93,753fddb5119932b312e003d78723eb9677ef0b3d047d498ac139b25e0c8a5f93,ground_truth_8192.json#case-4,ctx-8192-full-4,../logs/ctx-8192-full-4.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,397,true,False,False,False,," {""start"": ""QRMQER82YC"", ""mid"": ""HXX4LZ6YDX"", ""end"": ""C272N9JPMV""}
+Okay, let me try to figure out how to solve this. The user provided a long archive with multiple blocks, some labeled as RECORD. My task is to read through the archive, find the three RECORD codes, and copy them exactly. The answer needs to be in JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I'll scan through the archive blocks to locate the RECORD labels. Starting from"
+8192,full,5,819247,be796bf0e6eccffe8e8bf32f33b6761a89d7f9b5b853ef5dcb53b510974780b9,be796bf0e6eccffe8e8bf32f33b6761a89d7f9b5b853ef5dcb53b510974780b9,ground_truth_8192.json#case-5,ctx-8192-full-5,../logs/ctx-8192-full-5.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,389,true,False,False,False,," {""start"": ""UFDB22ZWJU"", ""mid"": ""GAJ7DY5Q5S"", ""end"": ""L9A37EX72H""}
+Okay, let me try to figure out how to solve this. The user provided a long archive with multiple blocks, some labeled as RECORD. My task is to read through the archive, find the three RECORD codes, and copy them exactly. Then, I need to output them in a JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I'll scan through the archive blocks to locate the RECORD labels"
+8192,pruned_same_ctx,1,819243,90c49110eac508d7b73619cab346cb5ae920d5b808b8db56bb04788daf0f8cfd,8557290fa4a2886b66fa10721b023a51b9ab592997d8e1b70296f0df2daf2b3c,ground_truth_8192.json#case-1,ctx-8192-pruned_same_ctx-1,../logs/ctx-8192-pruned_same_ctx-1.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,402,true,False,False,False,," {""start"": ""XA9N7XZGXB"", ""mid"": ""X9ACUXQWBX"", ""end"": ""F7AWEWGPSK""}
+Okay, let me try to figure this out. The user provided an archive with multiple blocks and some lines labeled RECORD. My task is to read through the archive, find the three RECORD codes, and copy them exactly. The answer needs to be in JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I'll scan through the archive blocks. Each block is labeled with a number, like Archive block 0"
+8192,pruned_same_ctx,2,819244,a727bc4772f537d29a4fe1f8f77d6ca66c5ea93b3d9bd331f11a7c815753abd5,61fc1486762b9c6ad95c1124657d384f48871518513d30414196eb5d9e5910c5,ground_truth_8192.json#case-2,ctx-8192-pruned_same_ctx-2,../logs/ctx-8192-pruned_same_ctx-2.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,354,true,False,False,False,," {""start"": ""XDJ5KXPN3B"", ""mid"": ""62TV9V5CSL"", ""end"": ""R8QWCQTW37""}
+Okay, let me try to figure this out. The user provided a bunch of archive blocks with some lines labeled RECORD. My task is to read through them and find the three RECORD codes.
+
+First, I'll scan through each archive block to locate the lines that start with ""RECORD"". The first one I see is in Archive block 00: ""RECORD start: XDJ5KXPN3B"". So that's the"
+8192,pruned_same_ctx,3,819245,7c160a36c23560aae09931f2827a51d05633e638303d9a173d42f6ece3d2b14b,be1b5a8b76db123afb97296080dd2009b2bbfcf5ea6bb50439b65d8074cf0300,ground_truth_8192.json#case-3,ctx-8192-pruned_same_ctx-3,../logs/ctx-8192-pruned_same_ctx-3.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,380,true,False,False,False,," {""start"": ""6YKWKBSVRR"", ""mid"": ""PGHC86S26M"", ""end"": ""YZPFRSKRGQ""}
+Okay, let me try to figure this out. The user provided a bunch of archive blocks with some lines labeled RECORD. My task is to read through them and copy the three RECORD codes exactly. 
+
+First, I'll scan through the archive blocks to find where the RECORD labels are. Starting from the top, Archive block 00 has a line that says ""RECORD start: 6YKWKBSVRR"". That's the first code."
+8192,pruned_same_ctx,4,819246,a6a8c04937ee34544d2a548cabb638f243c43764d026f8f90ae5251d74b04d8f,753fddb5119932b312e003d78723eb9677ef0b3d047d498ac139b25e0c8a5f93,ground_truth_8192.json#case-4,ctx-8192-pruned_same_ctx-4,../logs/ctx-8192-pruned_same_ctx-4.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,409,true,False,False,False,," {""start"": ""QRMQER82YC"", ""mid"": ""HXX4LZ6YDX"", ""end"": ""C272N9JPMV""}
+Okay, let me try to figure this out. The user provided a bunch of text that looks like an archive with different blocks. They mentioned that only lines labeled RECORD contain codes to copy. My task is to read through the archive, find the three RECORD codes, and copy them exactly. Then, I need to reply with a JSON object containing the keys ""start"", ""mid"", and ""end"" in that order, each corresponding to the"
+8192,pruned_same_ctx,5,819247,19992ed51fa2c5b8061718438daf985517d981f0d6ff2c7d8bb3042d3f19cc9c,be796bf0e6eccffe8e8bf32f33b6761a89d7f9b5b853ef5dcb53b510974780b9,ground_truth_8192.json#case-5,ctx-8192-pruned_same_ctx-5,../logs/ctx-8192-pruned_same_ctx-5.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,429,true,False,False,False,," {""start"": ""UFDB22ZWJU"", ""mid"": ""GAJ7DY5Q5S"", ""end"": ""L9A37EX72H""}
+Okay, let me try to figure this out. The user provided a bunch of text that looks like an archive with different blocks. They mentioned that only lines labeled RECORD contain codes to copy. My task is to read through the archive, find the three RECORD codes, and copy them exactly.
+
+First, I'll scan through each archive block to see where the RECORD labels are. Let me go through each block one by one.
+
+Looking at Archive block"
+8192,pruned_fit_ctx,1,819243,90c49110eac508d7b73619cab346cb5ae920d5b808b8db56bb04788daf0f8cfd,8557290fa4a2886b66fa10721b023a51b9ab592997d8e1b70296f0df2daf2b3c,ground_truth_8192.json#case-1,ctx-8192-pruned_fit_ctx-1,../logs/ctx-8192-pruned_fit_ctx-1.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,402,true,False,False,False,," {""start"": ""XA9N7XZGXB"", ""mid"": ""X9ACUXQWBX"", ""end"": ""F7AWEWGPSK""}
+Okay, let me try to figure this out. The user provided an archive with multiple blocks and some lines labeled RECORD. My task is to read through the archive, find the three RECORD codes, and copy them exactly. The answer needs to be in JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I'll scan through the archive blocks. Each block is labeled with a number, like Archive block 0"
+8192,pruned_fit_ctx,2,819244,a727bc4772f537d29a4fe1f8f77d6ca66c5ea93b3d9bd331f11a7c815753abd5,61fc1486762b9c6ad95c1124657d384f48871518513d30414196eb5d9e5910c5,ground_truth_8192.json#case-2,ctx-8192-pruned_fit_ctx-2,../logs/ctx-8192-pruned_fit_ctx-2.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,354,true,False,False,False,," {""start"": ""XDJ5KXPN3B"", ""mid"": ""62TV9V5CSL"", ""end"": ""R8QWCQTW37""}
+Okay, let me try to figure this out. The user provided a bunch of archive blocks with some lines labeled RECORD. My task is to read through them and find the three RECORD codes.
+
+First, I'll scan through each archive block to locate the lines that start with ""RECORD"". The first one I see is in Archive block 00: ""RECORD start: XDJ5KXPN3B"". So that's the"
+8192,pruned_fit_ctx,3,819245,7c160a36c23560aae09931f2827a51d05633e638303d9a173d42f6ece3d2b14b,be1b5a8b76db123afb97296080dd2009b2bbfcf5ea6bb50439b65d8074cf0300,ground_truth_8192.json#case-3,ctx-8192-pruned_fit_ctx-3,../logs/ctx-8192-pruned_fit_ctx-3.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,380,true,False,False,False,," {""start"": ""6YKWKBSVRR"", ""mid"": ""PGHC86S26M"", ""end"": ""YZPFRSKRGQ""}
+Okay, let me try to figure this out. The user provided a bunch of archive blocks with some lines labeled RECORD. My task is to read through them and copy the three RECORD codes exactly. 
+
+First, I'll scan through the archive blocks to find where the RECORD labels are. Starting from the top, Archive block 00 has a line that says ""RECORD start: 6YKWKBSVRR"". That's the first code."
+8192,pruned_fit_ctx,4,819246,a6a8c04937ee34544d2a548cabb638f243c43764d026f8f90ae5251d74b04d8f,753fddb5119932b312e003d78723eb9677ef0b3d047d498ac139b25e0c8a5f93,ground_truth_8192.json#case-4,ctx-8192-pruned_fit_ctx-4,../logs/ctx-8192-pruned_fit_ctx-4.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,409,true,False,False,False,," {""start"": ""QRMQER82YC"", ""mid"": ""HXX4LZ6YDX"", ""end"": ""C272N9JPMV""}
+Okay, let me try to figure this out. The user provided a bunch of text that looks like an archive with different blocks. They mentioned that only lines labeled RECORD contain codes to copy. My task is to read through the archive, find the three RECORD codes, and copy them exactly. Then, I need to reply with a JSON object containing the keys ""start"", ""mid"", and ""end"" in that order, each corresponding to the"
+8192,pruned_fit_ctx,5,819247,19992ed51fa2c5b8061718438daf985517d981f0d6ff2c7d8bb3042d3f19cc9c,be796bf0e6eccffe8e8bf32f33b6761a89d7f9b5b853ef5dcb53b510974780b9,ground_truth_8192.json#case-5,ctx-8192-pruned_fit_ctx-5,../logs/ctx-8192-pruned_fit_ctx-5.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,429,true,False,False,False,," {""start"": ""UFDB22ZWJU"", ""mid"": ""GAJ7DY5Q5S"", ""end"": ""L9A37EX72H""}
+Okay, let me try to figure this out. The user provided a bunch of text that looks like an archive with different blocks. They mentioned that only lines labeled RECORD contain codes to copy. My task is to read through the archive, find the three RECORD codes, and copy them exactly.
+
+First, I'll scan through each archive block to see where the RECORD labels are. Let me go through each block one by one.
+
+Looking at Archive block"
+16384,full,1,1638443,e6773020ddee39bb9c3395491d00b5626bffbec65fade6f08c8276fa0f43e588,e6773020ddee39bb9c3395491d00b5626bffbec65fade6f08c8276fa0f43e588,ground_truth_16384.json#case-1,ctx-16384-full-1,../logs/ctx-16384-full-1.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,421,true,False,False,False,," {""start"": ""WNK9HGKV59"", ""mid"": ""22GNAMFAJQ"", ""end"": ""VZHCJRAXHJ""}
+Okay, let me try to figure out how to solve this. The user provided a long archive with multiple blocks, some labeled as RECORD. My task is to find the three RECORD codes: start, mid, and end.
+
+First, I'll scan through the archive blocks to locate where the RECORD labels are. The instruction says only lines labeled RECORD contain codes to copy. So I need to look for lines that start with ""RECORD"" followed by some text"
+16384,full,2,1638444,1202fe6fa0db6dab39334ccf71930df3bf61db0bee0f50be9f09f1923d511fdd,1202fe6fa0db6dab39334ccf71930df3bf61db0bee0f50be9f09f1923d511fdd,ground_truth_16384.json#case-2,ctx-16384-full-2,../logs/ctx-16384-full-2.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,420,true,False,False,False,," {""start"": ""3W286THVVX"", ""mid"": ""M7PPJF7WPJ"", ""end"": ""XPZQMJ5LH5""}
+Okay, let me try to figure out how to solve this problem. So, the user provided a bunch of archive blocks with some lines labeled as RECORD. My task is to read through them and copy the three RECORD codes exactly. 
+
+First, I need to scan through each archive block to find the lines that are marked as RECORD. The instruction says only lines labeled RECORD contain codes to copy. So I'll go through each block one by one"
+16384,full,3,1638445,e05f02f6b8c637f64515e2e168a36d479dc7a587a2cd37808e275089a8a63da3,e05f02f6b8c637f64515e2e168a36d479dc7a587a2cd37808e275089a8a63da3,ground_truth_16384.json#case-3,ctx-16384-full-3,../logs/ctx-16384-full-3.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,393,true,False,False,False,," {""start"": ""HABZYX3RCZ"", ""mid"": ""UQGW4YDLV6"", ""end"": ""6LYF327HAV""}
+Okay, let me try to figure out how to solve this. The user provided a long archive with multiple blocks, some labeled as RECORD. My task is to find the three RECORD codes: start, mid, and end.
+
+First, I'll scan through the archive blocks to locate where the RECORD labels are. The first RECORD is labeled ""start"" and the next one is ""mid"", followed by ""end"". 
+
+Looking at the first few blocks,"
+16384,full,4,1638446,46441b0da2eae6154c352a30f4661614cc294f00170bf4aa21ff743af461a7da,46441b0da2eae6154c352a30f4661614cc294f00170bf4aa21ff743af461a7da,ground_truth_16384.json#case-4,ctx-16384-full-4,../logs/ctx-16384-full-4.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,369,true,False,False,False,," {""start"": ""WAGDK5UG8A"", ""mid"": ""P7SVQBBFE6"", ""end"": ""XSS29YH89R""}
+Okay, let me try to figure this out. The user provided a long archive with multiple blocks, some labeled as RECORD. My task is to find the three RECORD codes: start, mid, and end.
+
+First, I'll scan through the archive blocks to locate where the RECORD labels are. Starting from the beginning, Archive block 00 has a line that says ""RECORD start: WAGDK5UG8A"". That's the"
+16384,full,5,1638447,a6c5e6fa2d4423c87e9759fefea00c5d21e13fd44119a30042b47036639e1a69,a6c5e6fa2d4423c87e9759fefea00c5d21e13fd44119a30042b47036639e1a69,ground_truth_16384.json#case-5,ctx-16384-full-5,../logs/ctx-16384-full-5.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,422,true,False,False,False,," {""start"": ""D67DEAERJE"", ""mid"": ""TVWKUDHPAV"", ""end"": ""BW7ZFGK5D3""}
+Okay, let me try to figure out how to solve this. The user provided a long archive with multiple blocks, some labeled as RECORD. My task is to find the three RECORD codes: start, mid, and end.
+
+First, I'll scan through the archive blocks to locate where the RECORD labels are. The instruction says only lines labeled RECORD contain codes to copy. So I need to look for lines that start with ""RECORD"" followed by some text.
+
+"
+16384,pruned_same_ctx,1,1638443,40db4ccad9792f45b02804f6f713de14c443a79eb846fa69ba30749cd5f56868,e6773020ddee39bb9c3395491d00b5626bffbec65fade6f08c8276fa0f43e588,ground_truth_16384.json#case-1,ctx-16384-pruned_same_ctx-1,../logs/ctx-16384-pruned_same_ctx-1.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,417,true,False,False,False,," {""start"": ""WNK9HGKV59"", ""mid"": ""22GNAMFAJQ"", ""end"": ""VZHCJRAXHJ""}
+Okay, let me try to figure out how to solve this. The user provided a long archive with various blocks of text, and they mentioned that only lines labeled RECORD contain codes to copy. My task is to read through the archive, find the three RECORD codes, and copy them exactly. Then, I need to reply with a JSON object containing the keys ""start"", ""mid"", and ""end"" in that order, each corresponding to the three codes.
+
+"
+16384,pruned_same_ctx,2,1638444,190256b30c7605c6486f2f17e62e243cced6b95fcf40e5c2f3ea1aaa03e23641,1202fe6fa0db6dab39334ccf71930df3bf61db0bee0f50be9f09f1923d511fdd,ground_truth_16384.json#case-2,ctx-16384-pruned_same_ctx-2,../logs/ctx-16384-pruned_same_ctx-2.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,396,true,False,False,False,," {""start"": ""3W286THVVX"", ""mid"": ""M7PPJF7WPJ"", ""end"": ""XPZQMJ5LH5""}
+Okay, let me try to figure out how to solve this problem. So, the user provided a bunch of archive blocks with some lines labeled as RECORD. My task is to read through the archive and copy the three RECORD codes exactly. The answer needs to be in JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I need to scan through the archive blocks to find where the RECORD labels are."
+16384,pruned_same_ctx,3,1638445,1f21021dec58d989f9ed7631d26725fa4a3f971fcf07266492e9df7834ff3e9b,e05f02f6b8c637f64515e2e168a36d479dc7a587a2cd37808e275089a8a63da3,ground_truth_16384.json#case-3,ctx-16384-pruned_same_ctx-3,../logs/ctx-16384-pruned_same_ctx-3.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,423,true,False,False,False,," {""start"": ""HABZYX3RCZ"", ""mid"": ""UQGW4YDLV6"", ""end"": ""6LYF327HAV""}
+Okay, let me try to figure out how to solve this. The user provided a bunch of archive blocks with some lines labeled RECORD. My task is to read through them and find the three RECORD codes. 
+
+First, I'll scan through each archive block to see where the RECORD labels are. The instructions say that only lines labeled RECORD contain codes to copy. So I need to look for lines that start with ""RECORD"" followed by some text.
+
+"
+16384,pruned_same_ctx,4,1638446,c2346765fd4f2470e344e7a9670bcc85a945c411f9deb5a4c89dacff7036f474,46441b0da2eae6154c352a30f4661614cc294f00170bf4aa21ff743af461a7da,ground_truth_16384.json#case-4,ctx-16384-pruned_same_ctx-4,../logs/ctx-16384-pruned_same_ctx-4.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,413,true,False,False,False,," {""start"": ""WAGDK5UG8A"", ""mid"": ""P7SVQBBFE6"", ""end"": ""XSS29YH89R""}
+Okay, let me try to figure this out. The user provided a long archive with various blocks of text. They mentioned that only lines labeled RECORD contain codes to copy. My task is to read through the archive, find the three RECORD codes, and copy them exactly. Then, I need to reply with a JSON object containing the keys ""start"", ""mid"", and ""end"" in that order, each corresponding to the respective codes.
+
+First,"
+16384,pruned_same_ctx,5,1638447,bc0d15acd33b98df454b039379935d49136c29f39934b093866a3ff0c7a5d0ed,a6c5e6fa2d4423c87e9759fefea00c5d21e13fd44119a30042b47036639e1a69,ground_truth_16384.json#case-5,ctx-16384-pruned_same_ctx-5,../logs/ctx-16384-pruned_same_ctx-5.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,413,true,False,False,False,," {""start"": ""D67DEAERJE"", ""mid"": ""TVWKUDHPAV"", ""end"": ""BW7ZFGK5D3""}
+Okay, let me try to figure out how to solve this problem. So, the user provided a bunch of archive blocks with some lines labeled as RECORD. My task is to read through the archive and copy the three RECORD codes exactly. The answer needs to be in JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I need to scan through the archive blocks to find the lines that are marked as RECORD. The user"
+16384,pruned_fit_ctx,1,1638443,40db4ccad9792f45b02804f6f713de14c443a79eb846fa69ba30749cd5f56868,e6773020ddee39bb9c3395491d00b5626bffbec65fade6f08c8276fa0f43e588,ground_truth_16384.json#case-1,ctx-16384-pruned_fit_ctx-1,../logs/ctx-16384-pruned_fit_ctx-1.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,417,true,False,False,False,," {""start"": ""WNK9HGKV59"", ""mid"": ""22GNAMFAJQ"", ""end"": ""VZHCJRAXHJ""}
+Okay, let me try to figure out how to solve this. The user provided a long archive with various blocks of text, and they mentioned that only lines labeled RECORD contain codes to copy. My task is to read through the archive, find the three RECORD codes, and copy them exactly. Then, I need to reply with a JSON object containing the keys ""start"", ""mid"", and ""end"" in that order, each corresponding to the three codes.
+
+"
+16384,pruned_fit_ctx,2,1638444,190256b30c7605c6486f2f17e62e243cced6b95fcf40e5c2f3ea1aaa03e23641,1202fe6fa0db6dab39334ccf71930df3bf61db0bee0f50be9f09f1923d511fdd,ground_truth_16384.json#case-2,ctx-16384-pruned_fit_ctx-2,../logs/ctx-16384-pruned_fit_ctx-2.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,396,true,False,False,False,," {""start"": ""3W286THVVX"", ""mid"": ""M7PPJF7WPJ"", ""end"": ""XPZQMJ5LH5""}
+Okay, let me try to figure out how to solve this problem. So, the user provided a bunch of archive blocks with some lines labeled as RECORD. My task is to read through the archive and copy the three RECORD codes exactly. The answer needs to be in JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I need to scan through the archive blocks to find where the RECORD labels are."
+16384,pruned_fit_ctx,3,1638445,1f21021dec58d989f9ed7631d26725fa4a3f971fcf07266492e9df7834ff3e9b,e05f02f6b8c637f64515e2e168a36d479dc7a587a2cd37808e275089a8a63da3,ground_truth_16384.json#case-3,ctx-16384-pruned_fit_ctx-3,../logs/ctx-16384-pruned_fit_ctx-3.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,423,true,False,False,False,," {""start"": ""HABZYX3RCZ"", ""mid"": ""UQGW4YDLV6"", ""end"": ""6LYF327HAV""}
+Okay, let me try to figure out how to solve this. The user provided a bunch of archive blocks with some lines labeled RECORD. My task is to read through them and find the three RECORD codes. 
+
+First, I'll scan through each archive block to see where the RECORD labels are. The instructions say that only lines labeled RECORD contain codes to copy. So I need to look for lines that start with ""RECORD"" followed by some text.
+
+"
+16384,pruned_fit_ctx,4,1638446,c2346765fd4f2470e344e7a9670bcc85a945c411f9deb5a4c89dacff7036f474,46441b0da2eae6154c352a30f4661614cc294f00170bf4aa21ff743af461a7da,ground_truth_16384.json#case-4,ctx-16384-pruned_fit_ctx-4,../logs/ctx-16384-pruned_fit_ctx-4.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,413,true,False,False,False,," {""start"": ""WAGDK5UG8A"", ""mid"": ""P7SVQBBFE6"", ""end"": ""XSS29YH89R""}
+Okay, let me try to figure this out. The user provided a long archive with various blocks of text. They mentioned that only lines labeled RECORD contain codes to copy. My task is to read through the archive, find the three RECORD codes, and copy them exactly. Then, I need to reply with a JSON object containing the keys ""start"", ""mid"", and ""end"" in that order, each corresponding to the respective codes.
+
+First,"
+16384,pruned_fit_ctx,5,1638447,bc0d15acd33b98df454b039379935d49136c29f39934b093866a3ff0c7a5d0ed,a6c5e6fa2d4423c87e9759fefea00c5d21e13fd44119a30042b47036639e1a69,ground_truth_16384.json#case-5,ctx-16384-pruned_fit_ctx-5,../logs/ctx-16384-pruned_fit_ctx-5.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,413,true,False,False,False,," {""start"": ""D67DEAERJE"", ""mid"": ""TVWKUDHPAV"", ""end"": ""BW7ZFGK5D3""}
+Okay, let me try to figure out how to solve this problem. So, the user provided a bunch of archive blocks with some lines labeled as RECORD. My task is to read through the archive and copy the three RECORD codes exactly. The answer needs to be in JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I need to scan through the archive blocks to find the lines that are marked as RECORD. The user"
+32768,full,1,3276843,011ddfb9c995b5a348dd59056ac7d0d11e024bd05b628f67d90807e28ebd72d5,011ddfb9c995b5a348dd59056ac7d0d11e024bd05b628f67d90807e28ebd72d5,ground_truth_32768.json#case-1,ctx-32768-full-1-resume-20261204-131634,../logs/ctx-32768-full-1-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,359,true,False,False,False,," {""start"": ""JKCGG5B42W"", ""mid"": ""65XH3R83S2"", ""end"": ""A3HFB5G8CZ""} 
+
+Okay, let me try to figure out how to solve this problem. The user provided a long text with multiple archive blocks, and within those blocks, there are lines labeled ""RECORD start"", ""RECORD mid"", and ""RECORD end"". My task is to extract those three codes exactly and present them in a JSON format with the keys ""start"", ""mid"", and ""end"" in that order.
+
+First,"
+32768,full,2,3276844,acdbf5dc4595c0a04916324e7631879032cbed1d333687e35f448aa4fa77bbe9,acdbf5dc4595c0a04916324e7631879032cbed1d333687e35f448aa4fa77bbe9,ground_truth_32768.json#case-2,ctx-32768-full-2-resume-20261204-131634,../logs/ctx-32768-full-2-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,412,true,False,False,False,," {""start"": ""G8JZ9JZVHZ"", ""mid"": ""XYC2S6WDLE"", ""end"": ""U5GL7UQWT6""} 
+
+Okay, let me try to figure out how to solve this. The user provided a long archive with multiple blocks, and they mentioned that only lines labeled RECORD contain codes to copy. My task is to find those three codes and present them in a JSON format with keys ""start"", ""mid"", and ""end"".
+
+First, I need to scan through the archive blocks to locate the RECORD lines. The user mentioned that the RECORD labels are in"
+32768,full,3,3276845,b8646766a5feedf229b509202d14cf2007a90129bab985fe8626b7654773a5a9,b8646766a5feedf229b509202d14cf2007a90129bab985fe8626b7654773a5a9,ground_truth_32768.json#case-3,ctx-32768-full-3-resume-20261204-131634,../logs/ctx-32768-full-3-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,382,true,False,False,False,," {""start"": ""GG4HNDJF3X"", ""mid"": ""FWX6YEWR72"", ""end"": ""QLX596HGAK""} 
+
+Okay, let me try to figure out how to solve this problem. The user provided a long text with multiple archive blocks, and within those blocks, there are lines labeled ""RECORD start"", ""RECORD mid"", and ""RECORD end"". My task is to extract those three codes exactly and present them in a JSON format with the keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I need to scan through"
+32768,full,4,3276846,5b402fa53b7041b21dddb03a65ee03e369af0cac0ee040b69903c06836ffde6d,5b402fa53b7041b21dddb03a65ee03e369af0cac0ee040b69903c06836ffde6d,ground_truth_32768.json#case-4,ctx-32768-full-4-resume-20261204-131634,../logs/ctx-32768-full-4-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,404,true,False,False,False,," {""start"": ""S7KNWLC57W"", ""mid"": ""APYZSXLEQY"", ""end"": ""A8AQ4Z5HHF""} 
+
+Okay, let me try to figure out how to solve this. The user provided a long text with multiple archive blocks, some labeled as RECORD. My task is to find the three RECORD codes and output them in JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I need to scan through the text to locate the RECORD labels. The user mentioned that only lines labeled RECORD contain codes to copy. So I"
+32768,full,5,3276847,f498de42764ea0aa085df520b3f8db730fabd5c9ecaa7dd379506a5bd15abc76,f498de42764ea0aa085df520b3f8db730fabd5c9ecaa7dd379506a5bd15abc76,ground_truth_32768.json#case-5,ctx-32768-full-5-resume-20261204-131634,../logs/ctx-32768-full-5-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,306,true,False,False,False,," {""start"": ""5MCW6XRLKW"", ""mid"": ""C7BCV657CT"", ""end"": ""KRLN3RQ4P7""} The three RECORD codes are:
+
+- **Start**: `5MCW6XRLKW`
+- **Mid**: `C7BCV657CT`
+- **End**: `KRLN3RQ4P7`
+
+These codes are found in the provided text, with the start code appearing first, followed by the mid code, and ending with the end code. The JSON format is used to represent these codes in the specified"
+32768,pruned_same_ctx,1,3276843,d43d152c708baabc689c174948d51f2e5d8cca3c8f40bac218c1ece996ced32e,011ddfb9c995b5a348dd59056ac7d0d11e024bd05b628f67d90807e28ebd72d5,ground_truth_32768.json#case-1,ctx-32768-pruned_same_ctx-1-resume-20261204-131634,../logs/ctx-32768-pruned_same_ctx-1-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,374,true,False,False,False,," {""start"": ""JKCGG5B42W"", ""mid"": ""65XH3R83S2"", ""end"": ""A3HFB5G8CZ""}.
+Okay, let me try to figure this out. The user provided a long block of text with various Archive blocks and some lines labeled RECORD. My task is to find the three RECORD codes and copy them exactly. 
+
+First, I'll scan through the text to locate the RECORD lines. The first RECORD is labeled ""start"" and the next one is ""mid"", followed by ""end"". 
+
+Looking at the text, the"
+32768,pruned_same_ctx,2,3276844,96eab16ee26f6f376e80107b7d51708fabe835d9754b4a5572ea3b634c234efc,acdbf5dc4595c0a04916324e7631879032cbed1d333687e35f448aa4fa77bbe9,ground_truth_32768.json#case-2,ctx-32768-pruned_same_ctx-2-resume-20261204-131634,../logs/ctx-32768-pruned_same_ctx-2-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,371,true,False,False,False,," {""start"": ""G8JZ9JZVHZ"", ""mid"": ""XYC2S6WDLE"", ""end"": ""U5GL7UQWT6""}.
+Okay, let me try to figure this out. The user provided a long block of text with various lines, some labeled as RECORD. My task is to find the three RECORD codes and output them in JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I'll scan through the text to locate the RECORD lines. The first RECORD is labeled ""start"" and the last one is ""end""."
+32768,pruned_same_ctx,3,3276845,2e3bd5eb5cc276810e0bd4e831b25d12199c973cba381ce8a19269b58a3ca5d5,b8646766a5feedf229b509202d14cf2007a90129bab985fe8626b7654773a5a9,ground_truth_32768.json#case-3,ctx-32768-pruned_same_ctx-3-resume-20261204-131634,../logs/ctx-32768-pruned_same_ctx-3-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,360,true,False,False,False,," {""start"": ""GG4HNDJF3X"", ""mid"": ""FWX6YEWR72"", ""end"": ""QLX596HGAK""}.
+Okay, let me try to figure this out. The user provided a long text with various archive blocks and some lines labeled as RECORD. My task is to find the three RECORD codes and copy them exactly. 
+
+First, I'll scan through the text to locate the RECORD labels. Starting from the top, I see ""RECORD start: GG4HNDJF3X"" in Archive block 00. That's the start code."
+32768,pruned_same_ctx,4,3276846,7295f5abb14724db81ea2d8b30a52ad27416aab4d92cab9810b80d59eab20d99,5b402fa53b7041b21dddb03a65ee03e369af0cac0ee040b69903c06836ffde6d,ground_truth_32768.json#case-4,ctx-32768-pruned_same_ctx-4-resume-20261204-131634,../logs/ctx-32768-pruned_same_ctx-4-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,365,true,False,False,False,," {""start"": ""S7KNWLC57W"", ""mid"": ""APYZSXLEQY"", ""end"": ""A8AQ4Z5HHF""}.
+Okay, let me try to figure this out. The user provided a long block of text with various lines, some labeled as RECORD. My task is to find the three RECORD codes and copy them exactly. 
+
+First, I'll scan through the text to locate the RECORD labels. Starting from the top, the first line that says ""RECORD start: S7KNWLC57W"" is the start code. Then, further down,"
+32768,pruned_same_ctx,5,3276847,cf786699d933ae8e8d1d0d97280477b614faf18f795042409fd852f804fdd7c7,f498de42764ea0aa085df520b3f8db730fabd5c9ecaa7dd379506a5bd15abc76,ground_truth_32768.json#case-5,ctx-32768-pruned_same_ctx-5-resume-20261204-131634,../logs/ctx-32768-pruned_same_ctx-5-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,371,true,False,False,False,," {""start"": ""5MCW6XRLKW"", ""mid"": ""C7BCV657CT"", ""end"": ""KRLN3RQ4P7""}.
+Okay, let me try to figure this out. The user provided a long block of text with various lines, some labeled as RECORD. My task is to find the three RECORD codes and output them in JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I'll scan through the text to locate the RECORD lines. The first RECORD is labeled ""start"" and the last one is ""end""."
+32768,pruned_fit_ctx,1,3276843,d43d152c708baabc689c174948d51f2e5d8cca3c8f40bac218c1ece996ced32e,011ddfb9c995b5a348dd59056ac7d0d11e024bd05b628f67d90807e28ebd72d5,ground_truth_32768.json#case-1,ctx-32768-pruned_fit_ctx-1-resume-20261204-131634,../logs/ctx-32768-pruned_fit_ctx-1-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,374,true,False,False,False,," {""start"": ""JKCGG5B42W"", ""mid"": ""65XH3R83S2"", ""end"": ""A3HFB5G8CZ""}.
+Okay, let me try to figure this out. The user provided a long block of text with various Archive blocks and some lines labeled RECORD. My task is to find the three RECORD codes and copy them exactly. 
+
+First, I'll scan through the text to locate the RECORD lines. The first RECORD is labeled ""start"" and the next one is ""mid"", followed by ""end"". 
+
+Looking at the text, the"
+32768,pruned_fit_ctx,2,3276844,96eab16ee26f6f376e80107b7d51708fabe835d9754b4a5572ea3b634c234efc,acdbf5dc4595c0a04916324e7631879032cbed1d333687e35f448aa4fa77bbe9,ground_truth_32768.json#case-2,ctx-32768-pruned_fit_ctx-2-resume-20261204-131634,../logs/ctx-32768-pruned_fit_ctx-2-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,371,true,False,False,False,," {""start"": ""G8JZ9JZVHZ"", ""mid"": ""XYC2S6WDLE"", ""end"": ""U5GL7UQWT6""}.
+Okay, let me try to figure this out. The user provided a long block of text with various lines, some labeled as RECORD. My task is to find the three RECORD codes and output them in JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I'll scan through the text to locate the RECORD lines. The first RECORD is labeled ""start"" and the last one is ""end""."
+32768,pruned_fit_ctx,3,3276845,2e3bd5eb5cc276810e0bd4e831b25d12199c973cba381ce8a19269b58a3ca5d5,b8646766a5feedf229b509202d14cf2007a90129bab985fe8626b7654773a5a9,ground_truth_32768.json#case-3,ctx-32768-pruned_fit_ctx-3-resume-20261204-131634,../logs/ctx-32768-pruned_fit_ctx-3-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,360,true,False,False,False,," {""start"": ""GG4HNDJF3X"", ""mid"": ""FWX6YEWR72"", ""end"": ""QLX596HGAK""}.
+Okay, let me try to figure this out. The user provided a long text with various archive blocks and some lines labeled as RECORD. My task is to find the three RECORD codes and copy them exactly. 
+
+First, I'll scan through the text to locate the RECORD labels. Starting from the top, I see ""RECORD start: GG4HNDJF3X"" in Archive block 00. That's the start code."
+32768,pruned_fit_ctx,4,3276846,7295f5abb14724db81ea2d8b30a52ad27416aab4d92cab9810b80d59eab20d99,5b402fa53b7041b21dddb03a65ee03e369af0cac0ee040b69903c06836ffde6d,ground_truth_32768.json#case-4,ctx-32768-pruned_fit_ctx-4-resume-20261204-131634,../logs/ctx-32768-pruned_fit_ctx-4-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,365,true,False,False,False,," {""start"": ""S7KNWLC57W"", ""mid"": ""APYZSXLEQY"", ""end"": ""A8AQ4Z5HHF""}.
+Okay, let me try to figure this out. The user provided a long block of text with various lines, some labeled as RECORD. My task is to find the three RECORD codes and copy them exactly. 
+
+First, I'll scan through the text to locate the RECORD labels. Starting from the top, the first line that says ""RECORD start: S7KNWLC57W"" is the start code. Then, further down,"
+32768,pruned_fit_ctx,5,3276847,cf786699d933ae8e8d1d0d97280477b614faf18f795042409fd852f804fdd7c7,f498de42764ea0aa085df520b3f8db730fabd5c9ecaa7dd379506a5bd15abc76,ground_truth_32768.json#case-5,ctx-32768-pruned_fit_ctx-5-resume-20261204-131634,../logs/ctx-32768-pruned_fit_ctx-5-resume-20261204-131634.log,TRUNCATED,limit,128,false,true,true,true,true,true,true,371,true,False,False,False,," {""start"": ""5MCW6XRLKW"", ""mid"": ""C7BCV657CT"", ""end"": ""KRLN3RQ4P7""}.
+Okay, let me try to figure this out. The user provided a long block of text with various lines, some labeled as RECORD. My task is to find the three RECORD codes and output them in JSON format with keys ""start"", ""mid"", and ""end"" in that order.
+
+First, I'll scan through the text to locate the RECORD lines. The first RECORD is labeled ""start"" and the last one is ""end""."

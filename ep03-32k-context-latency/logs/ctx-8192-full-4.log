@@ -1,0 +1,139 @@
+Sanitized excerpt of the historical llama.cpp log.
+0.00.197.985 I cmn  common_param: common_params_print_info: build 12868 (3e23348af) with Clang 22.1.8 for Windows x86_64
+0.00.252.218 I cmn  common_param:   - CUDA0   : NVIDIA GeForce RTX 3080 Laptop GPU (16383 MiB, 15267 MiB free)
+0.00.912.316 I load_tensors: offloaded 37/37 layers to GPU
+0.02.675.137 I llama_context: n_ctx                 = 8704
+0.02.675.137 I llama_context: n_ctx_seq             = 8704
+0.02.675.146 I llama_context: n_ctx_seq (8704) < n_ctx_train (40960) -- the full capacity of the model will not be utilized
+0.02.675.693 I llama_context:  CUDA_Host  output buffer size =     0.58 MiB
+0.02.797.786 I slot   load_model: id  0 | task -1 | new slot, n_ctx = 8704
+0.06.329.594 D slot handle_last_: id  0 | task 0 | slot decode token, id=5212, n_ctx = 8704, n_tokens = 8192, truncated = 0
+0.06.348.408 D slot handle_last_: id  0 | task 0 | slot decode token, id=2468, n_ctx = 8704, n_tokens = 8193, truncated = 0
+0.06.366.847 D slot handle_last_: id  0 | task 0 | slot decode token, id=788, n_ctx = 8704, n_tokens = 8194, truncated = 0
+0.06.382.872 D slot handle_last_: id  0 | task 0 | slot decode token, id=330, n_ctx = 8704, n_tokens = 8195, truncated = 0
+0.06.399.020 D slot handle_last_: id  0 | task 0 | slot decode token, id=48, n_ctx = 8704, n_tokens = 8196, truncated = 0
+0.06.415.147 D slot handle_last_: id  0 | task 0 | slot decode token, id=23652, n_ctx = 8704, n_tokens = 8197, truncated = 0
+0.06.431.261 D slot handle_last_: id  0 | task 0 | slot decode token, id=48, n_ctx = 8704, n_tokens = 8198, truncated = 0
+0.06.447.302 D slot handle_last_: id  0 | task 0 | slot decode token, id=640, n_ctx = 8704, n_tokens = 8199, truncated = 0
+0.06.463.322 D slot handle_last_: id  0 | task 0 | slot decode token, id=23, n_ctx = 8704, n_tokens = 8200, truncated = 0
+0.06.479.458 D slot handle_last_: id  0 | task 0 | slot decode token, id=17, n_ctx = 8704, n_tokens = 8201, truncated = 0
+0.06.495.443 D slot handle_last_: id  0 | task 0 | slot decode token, id=92844, n_ctx = 8704, n_tokens = 8202, truncated = 0
+0.06.511.458 D slot handle_last_: id  0 | task 0 | slot decode token, id=497, n_ctx = 8704, n_tokens = 8203, truncated = 0
+0.06.527.727 D slot handle_last_: id  0 | task 0 | slot decode token, id=330, n_ctx = 8704, n_tokens = 8204, truncated = 0
+0.06.543.726 D slot handle_last_: id  0 | task 0 | slot decode token, id=16106, n_ctx = 8704, n_tokens = 8205, truncated = 0
+0.06.559.763 D slot handle_last_: id  0 | task 0 | slot decode token, id=788, n_ctx = 8704, n_tokens = 8206, truncated = 0
+0.06.575.694 D slot handle_last_: id  0 | task 0 | slot decode token, id=330, n_ctx = 8704, n_tokens = 8207, truncated = 0
+0.06.591.760 D slot handle_last_: id  0 | task 0 | slot decode token, id=39, n_ctx = 8704, n_tokens = 8208, truncated = 0
+0.06.607.777 D slot handle_last_: id  0 | task 0 | slot decode token, id=6148, n_ctx = 8704, n_tokens = 8209, truncated = 0
+0.06.624.489 D slot handle_last_: id  0 | task 0 | slot decode token, id=19, n_ctx = 8704, n_tokens = 8210, truncated = 0
+0.06.640.738 D No parser definition detected, assuming pure content parser.0.06.640.740 D slot handle_last_: id  0 | task 0 | slot decode token, id=43, n_ctx = 8704, n_tokens = 8211, truncated = 0
+0.06.656.801 D No parser definition detected, assuming pure content parser.0.06.656.804 D slot handle_last_: id  0 | task 0 | slot decode token, id=57, n_ctx = 8704, n_tokens = 8212, truncated = 0
+0.06.672.741 D No parser definition detected, assuming pure content parser.0.06.672.744 D slot handle_last_: id  0 | task 0 | slot decode token, id=21, n_ctx = 8704, n_tokens = 8213, truncated = 0
+0.06.688.753 D slot handle_last_: id  0 | task 0 | slot decode token, id=56, n_ctx = 8704, n_tokens = 8214, truncated = 0
+0.06.704.833 D slot handle_last_: id  0 | task 0 | slot decode token, id=16591, n_ctx = 8704, n_tokens = 8215, truncated = 0
+0.06.720.808 D No parser definition detected, assuming pure content parser.0.06.720.810 D slot handle_last_: id  0 | task 0 | slot decode token, id=497, n_ctx = 8704, n_tokens = 8216, truncated = 0
+0.06.736.800 D slot handle_last_: id  0 | task 0 | slot decode token, id=330, n_ctx = 8704, n_tokens = 8217, truncated = 0
+0.06.752.688 D slot handle_last_: id  0 | task 0 | slot decode token, id=408, n_ctx = 8704, n_tokens = 8218, truncated = 0
+0.06.768.665 D No parser definition detected, assuming pure content parser.0.06.768.672 D slot handle_last_: id  0 | task 0 | slot decode token, id=788, n_ctx = 8704, n_tokens = 8219, truncated = 0
+0.06.784.885 D No parser definition detected, assuming pure content parser.0.06.784.887 D slot handle_last_: id  0 | task 0 | slot decode token, id=330, n_ctx = 8704, n_tokens = 8220, truncated = 0
+0.06.800.946 D slot handle_last_: id  0 | task 0 | slot decode token, id=34, n_ctx = 8704, n_tokens = 8221, truncated = 0
+0.06.817.090 D slot handle_last_: id  0 | task 0 | slot decode token, id=17, n_ctx = 8704, n_tokens = 8222, truncated = 0
+0.06.833.167 D slot handle_last_: id  0 | task 0 | slot decode token, id=22, n_ctx = 8704, n_tokens = 8223, truncated = 0
+0.06.849.405 D slot handle_last_: id  0 | task 0 | slot decode token, id=17, n_ctx = 8704, n_tokens = 8224, truncated = 0
+0.06.865.729 D slot handle_last_: id  0 | task 0 | slot decode token, id=45, n_ctx = 8704, n_tokens = 8225, truncated = 0
+0.06.881.849 D slot handle_last_: id  0 | task 0 | slot decode token, id=24, n_ctx = 8704, n_tokens = 8226, truncated = 0
+0.06.897.802 D slot handle_last_: id  0 | task 0 | slot decode token, id=41, n_ctx = 8704, n_tokens = 8227, truncated = 0
+0.06.913.912 D No parser definition detected, assuming pure content parser.0.06.913.915 D slot handle_last_: id  0 | task 0 | slot decode token, id=8795, n_ctx = 8704, n_tokens = 8228, truncated = 0
+0.06.930.226 D slot handle_last_: id  0 | task 0 | slot decode token, id=53, n_ctx = 8704, n_tokens = 8229, truncated = 0
+0.06.946.361 D slot handle_last_: id  0 | task 0 | slot decode token, id=16707, n_ctx = 8704, n_tokens = 8230, truncated = 0
+0.06.962.440 D slot handle_last_: id  0 | task 0 | slot decode token, id=32313, n_ctx = 8704, n_tokens = 8231, truncated = 0
+0.06.978.445 D No parser definition detected, assuming pure content parser.0.06.978.448 D slot handle_last_: id  0 | task 0 | slot decode token, id=11, n_ctx = 8704, n_tokens = 8232, truncated = 0
+0.06.994.482 D slot handle_last_: id  0 | task 0 | slot decode token, id=1077, n_ctx = 8704, n_tokens = 8233, truncated = 0
+0.07.010.650 D slot handle_last_: id  0 | task 0 | slot decode token, id=752, n_ctx = 8704, n_tokens = 8234, truncated = 0
+0.07.027.017 D slot handle_last_: id  0 | task 0 | slot decode token, id=1430, n_ctx = 8704, n_tokens = 8235, truncated = 0
+0.07.043.159 D slot handle_last_: id  0 | task 0 | slot decode token, id=311, n_ctx = 8704, n_tokens = 8236, truncated = 0
+0.07.059.159 D slot handle_last_: id  0 | task 0 | slot decode token, id=7071, n_ctx = 8704, n_tokens = 8237, truncated = 0
+0.07.075.296 D No parser definition detected, assuming pure content parser.0.07.075.298 D slot handle_last_: id  0 | task 0 | slot decode token, id=700, n_ctx = 8704, n_tokens = 8238, truncated = 0
+0.07.091.208 D No parser definition detected, assuming pure content parser.0.07.091.210 D slot handle_last_: id  0 | task 0 | slot decode token, id=1246, n_ctx = 8704, n_tokens = 8239, truncated = 0
+0.07.107.090 D slot handle_last_: id  0 | task 0 | slot decode token, id=311, n_ctx = 8704, n_tokens = 8240, truncated = 0
+0.07.123.086 D slot handle_last_: id  0 | task 0 | slot decode token, id=11625, n_ctx = 8704, n_tokens = 8241, truncated = 0
+0.07.139.283 D No parser definition detected, assuming pure content parser.0.07.139.285 D slot handle_last_: id  0 | task 0 | slot decode token, id=419, n_ctx = 8704, n_tokens = 8242, truncated = 0
+0.07.155.863 D slot handle_last_: id  0 | task 0 | slot decode token, id=13, n_ctx = 8704, n_tokens = 8243, truncated = 0
+0.07.171.869 D No parser definition detected, assuming pure content parser.0.07.171.871 D slot handle_last_: id  0 | task 0 | slot decode token, id=576, n_ctx = 8704, n_tokens = 8244, truncated = 0
+0.07.188.010 D No parser definition detected, assuming pure content parser.0.07.188.013 D slot handle_last_: id  0 | task 0 | slot decode token, id=1196, n_ctx = 8704, n_tokens = 8245, truncated = 0
+0.07.204.028 D slot handle_last_: id  0 | task 0 | slot decode token, id=3897, n_ctx = 8704, n_tokens = 8246, truncated = 0
+0.07.220.079 D slot handle_last_: id  0 | task 0 | slot decode token, id=264, n_ctx = 8704, n_tokens = 8247, truncated = 0
+0.07.236.336 D slot handle_last_: id  0 | task 0 | slot decode token, id=1293, n_ctx = 8704, n_tokens = 8248, truncated = 0
+0.07.252.365 D slot handle_last_: id  0 | task 0 | slot decode token, id=18132, n_ctx = 8704, n_tokens = 8249, truncated = 0
+0.07.268.431 D slot handle_last_: id  0 | task 0 | slot decode token, id=448, n_ctx = 8704, n_tokens = 8250, truncated = 0
+0.07.284.613 D slot handle_last_: id  0 | task 0 | slot decode token, id=5248, n_ctx = 8704, n_tokens = 8251, truncated = 0
+0.07.300.640 D slot handle_last_: id  0 | task 0 | slot decode token, id=10010, n_ctx = 8704, n_tokens = 8252, truncated = 0
+0.07.316.682 D No parser definition detected, assuming pure content parser.0.07.316.683 D slot handle_last_: id  0 | task 0 | slot decode token, id=11, n_ctx = 8704, n_tokens = 8253, truncated = 0
+0.07.332.785 D slot handle_last_: id  0 | task 0 | slot decode token, id=1045, n_ctx = 8704, n_tokens = 8254, truncated = 0
+0.07.348.801 D slot handle_last_: id  0 | task 0 | slot decode token, id=29829, n_ctx = 8704, n_tokens = 8255, truncated = 0
+0.07.364.786 D slot handle_last_: id  0 | task 0 | slot decode token, id=438, n_ctx = 8704, n_tokens = 8256, truncated = 0
+0.07.380.753 D slot handle_last_: id  0 | task 0 | slot decode token, id=55993, n_ctx = 8704, n_tokens = 8257, truncated = 0
+0.07.396.788 D slot handle_last_: id  0 | task 0 | slot decode token, id=13, n_ctx = 8704, n_tokens = 8258, truncated = 0
+0.07.412.851 D slot handle_last_: id  0 | task 0 | slot decode token, id=3017, n_ctx = 8704, n_tokens = 8259, truncated = 0
+0.07.429.030 D slot handle_last_: id  0 | task 0 | slot decode token, id=3383, n_ctx = 8704, n_tokens = 8260, truncated = 0
+0.07.445.407 D No parser definition detected, assuming pure content parser.0.07.445.409 D slot handle_last_: id  0 | task 0 | slot decode token, id=374, n_ctx = 8704, n_tokens = 8261, truncated = 0
+0.07.461.392 D slot handle_last_: id  0 | task 0 | slot decode token, id=311, n_ctx = 8704, n_tokens = 8262, truncated = 0
+0.07.477.359 D slot handle_last_: id  0 | task 0 | slot decode token, id=1349, n_ctx = 8704, n_tokens = 8263, truncated = 0
+0.07.493.326 D slot handle_last_: id  0 | task 0 | slot decode token, id=1526, n_ctx = 8704, n_tokens = 8264, truncated = 0
+0.07.509.326 D slot handle_last_: id  0 | task 0 | slot decode token, id=279, n_ctx = 8704, n_tokens = 8265, truncated = 0
+0.07.525.483 D slot handle_last_: id  0 | task 0 | slot decode token, id=18132, n_ctx = 8704, n_tokens = 8266, truncated = 0
+0.07.541.514 D slot handle_last_: id  0 | task 0 | slot decode token, id=11, n_ctx = 8704, n_tokens = 8267, truncated = 0
+0.07.557.504 D slot handle_last_: id  0 | task 0 | slot decode token, id=1477, n_ctx = 8704, n_tokens = 8268, truncated = 0
+0.07.573.564 D slot handle_last_: id  0 | task 0 | slot decode token, id=279, n_ctx = 8704, n_tokens = 8269, truncated = 0
+0.07.589.618 D No parser definition detected, assuming pure content parser.0.07.589.619 D slot handle_last_: id  0 | task 0 | slot decode token, id=2326, n_ctx = 8704, n_tokens = 8270, truncated = 0
+0.07.605.670 D slot handle_last_: id  0 | task 0 | slot decode token, id=55993, n_ctx = 8704, n_tokens = 8271, truncated = 0
+0.07.621.747 D slot handle_last_: id  0 | task 0 | slot decode token, id=13912, n_ctx = 8704, n_tokens = 8272, truncated = 0
+0.07.637.683 D slot handle_last_: id  0 | task 0 | slot decode token, id=11, n_ctx = 8704, n_tokens = 8273, truncated = 0
+0.07.653.783 D No parser definition detected, assuming pure content parser.0.07.653.784 D slot handle_last_: id  0 | task 0 | slot decode token, id=323, n_ctx = 8704, n_tokens = 8274, truncated = 0
+0.07.669.861 D slot handle_last_: id  0 | task 0 | slot decode token, id=2975, n_ctx = 8704, n_tokens = 8275, truncated = 0
+0.07.685.873 D slot handle_last_: id  0 | task 0 | slot decode token, id=1105, n_ctx = 8704, n_tokens = 8276, truncated = 0
+0.07.702.151 D slot handle_last_: id  0 | task 0 | slot decode token, id=6896, n_ctx = 8704, n_tokens = 8277, truncated = 0
+0.07.718.098 D No parser definition detected, assuming pure content parser.0.07.718.101 D slot handle_last_: id  0 | task 0 | slot decode token, id=13, n_ctx = 8704, n_tokens = 8278, truncated = 0
+0.07.734.108 D No parser definition detected, assuming pure content parser.0.07.734.110 D slot handle_last_: id  0 | task 0 | slot decode token, id=576, n_ctx = 8704, n_tokens = 8279, truncated = 0
+0.07.750.131 D slot handle_last_: id  0 | task 0 | slot decode token, id=4226, n_ctx = 8704, n_tokens = 8280, truncated = 0
+0.07.766.157 D slot handle_last_: id  0 | task 0 | slot decode token, id=3880, n_ctx = 8704, n_tokens = 8281, truncated = 0
+0.07.781.964 D No parser definition detected, assuming pure content parser.0.07.781.966 D slot handle_last_: id  0 | task 0 | slot decode token, id=311, n_ctx = 8704, n_tokens = 8282, truncated = 0
+0.07.797.776 D slot handle_last_: id  0 | task 0 | slot decode token, id=387, n_ctx = 8704, n_tokens = 8283, truncated = 0
+0.07.813.708 D slot handle_last_: id  0 | task 0 | slot decode token, id=304, n_ctx = 8704, n_tokens = 8284, truncated = 0
+0.07.829.647 D slot handle_last_: id  0 | task 0 | slot decode token, id=4718, n_ctx = 8704, n_tokens = 8285, truncated = 0
+0.07.845.858 D No parser definition detected, assuming pure content parser.0.07.845.860 D slot handle_last_: id  0 | task 0 | slot decode token, id=3561, n_ctx = 8704, n_tokens = 8286, truncated = 0
+0.07.862.004 D slot handle_last_: id  0 | task 0 | slot decode token, id=448, n_ctx = 8704, n_tokens = 8287, truncated = 0
+0.07.878.128 D slot handle_last_: id  0 | task 0 | slot decode token, id=6894, n_ctx = 8704, n_tokens = 8288, truncated = 0
+0.07.894.020 D slot handle_last_: id  0 | task 0 | slot decode token, id=330, n_ctx = 8704, n_tokens = 8289, truncated = 0
+0.07.909.857 D slot handle_last_: id  0 | task 0 | slot decode token, id=2468, n_ctx = 8704, n_tokens = 8290, truncated = 0
+0.07.925.927 D slot handle_last_: id  0 | task 0 | slot decode token, id=497, n_ctx = 8704, n_tokens = 8291, truncated = 0
+0.07.942.091 D No parser definition detected, assuming pure content parser.0.07.942.093 D slot handle_last_: id  0 | task 0 | slot decode token, id=330, n_ctx = 8704, n_tokens = 8292, truncated = 0
+0.07.958.012 D slot handle_last_: id  0 | task 0 | slot decode token, id=16106, n_ctx = 8704, n_tokens = 8293, truncated = 0
+0.07.973.876 D slot handle_last_: id  0 | task 0 | slot decode token, id=497, n_ctx = 8704, n_tokens = 8294, truncated = 0
+0.07.989.861 D slot handle_last_: id  0 | task 0 | slot decode token, id=323, n_ctx = 8704, n_tokens = 8295, truncated = 0
+0.08.005.991 D No parser definition detected, assuming pure content parser.0.08.005.993 D slot handle_last_: id  0 | task 0 | slot decode token, id=330, n_ctx = 8704, n_tokens = 8296, truncated = 0
+0.08.022.382 D No parser definition detected, assuming pure content parser.0.08.022.384 D slot handle_last_: id  0 | task 0 | slot decode token, id=408, n_ctx = 8704, n_tokens = 8297, truncated = 0
+0.08.038.325 D slot handle_last_: id  0 | task 0 | slot decode token, id=1, n_ctx = 8704, n_tokens = 8298, truncated = 0
+0.08.054.417 D No parser definition detected, assuming pure content parser.0.08.054.430 D slot handle_last_: id  0 | task 0 | slot decode token, id=304, n_ctx = 8704, n_tokens = 8299, truncated = 0
+0.08.070.409 D No parser definition detected, assuming pure content parser.0.08.070.410 D slot handle_last_: id  0 | task 0 | slot decode token, id=429, n_ctx = 8704, n_tokens = 8300, truncated = 0
+0.08.086.632 D slot handle_last_: id  0 | task 0 | slot decode token, id=1973, n_ctx = 8704, n_tokens = 8301, truncated = 0
+0.08.102.769 D slot handle_last_: id  0 | task 0 | slot decode token, id=382, n_ctx = 8704, n_tokens = 8302, truncated = 0
+0.08.118.660 D slot handle_last_: id  0 | task 0 | slot decode token, id=5338, n_ctx = 8704, n_tokens = 8303, truncated = 0
+0.08.134.871 D slot handle_last_: id  0 | task 0 | slot decode token, id=11, n_ctx = 8704, n_tokens = 8304, truncated = 0
+0.08.151.461 D slot handle_last_: id  0 | task 0 | slot decode token, id=358, n_ctx = 8704, n_tokens = 8305, truncated = 0
+0.08.167.859 D No parser definition detected, assuming pure content parser.0.08.167.861 D slot handle_last_: id  0 | task 0 | slot decode token, id=3278, n_ctx = 8704, n_tokens = 8306, truncated = 0
+0.08.183.753 D slot handle_last_: id  0 | task 0 | slot decode token, id=8569, n_ctx = 8704, n_tokens = 8307, truncated = 0
+0.08.199.754 D No parser definition detected, assuming pure content parser.0.08.199.756 D slot handle_last_: id  0 | task 0 | slot decode token, id=1526, n_ctx = 8704, n_tokens = 8308, truncated = 0
+0.08.215.696 D slot handle_last_: id  0 | task 0 | slot decode token, id=279, n_ctx = 8704, n_tokens = 8309, truncated = 0
+0.08.231.842 D No parser definition detected, assuming pure content parser.0.08.231.844 D slot handle_last_: id  0 | task 0 | slot decode token, id=18132, n_ctx = 8704, n_tokens = 8310, truncated = 0
+0.08.247.906 D No parser definition detected, assuming pure content parser.0.08.247.907 D slot handle_last_: id  0 | task 0 | slot decode token, id=10010, n_ctx = 8704, n_tokens = 8311, truncated = 0
+0.08.263.774 D slot handle_last_: id  0 | task 0 | slot decode token, id=311, n_ctx = 8704, n_tokens = 8312, truncated = 0
+0.08.279.961 D No parser definition detected, assuming pure content parser.0.08.279.964 D slot handle_last_: id  0 | task 0 | slot decode token, id=24523, n_ctx = 8704, n_tokens = 8313, truncated = 0
+0.08.296.030 D No parser definition detected, assuming pure content parser.0.08.296.031 D slot handle_last_: id  0 | task 0 | slot decode token, id=279, n_ctx = 8704, n_tokens = 8314, truncated = 0
+0.08.311.893 D No parser definition detected, assuming pure content parser.0.08.311.894 D slot handle_last_: id  0 | task 0 | slot decode token, id=55993, n_ctx = 8704, n_tokens = 8315, truncated = 0
+0.08.327.729 D slot handle_last_: id  0 | task 0 | slot decode token, id=9201, n_ctx = 8704, n_tokens = 8316, truncated = 0
+0.08.343.725 D No parser definition detected, assuming pure content parser.0.08.343.728 D slot handle_last_: id  0 | task 0 | slot decode token, id=13, n_ctx = 8704, n_tokens = 8317, truncated = 0
+0.08.359.715 D slot handle_last_: id  0 | task 0 | slot decode token, id=27657, n_ctx = 8704, n_tokens = 8318, truncated = 0
+0.08.375.583 I slot print_timing: id  0 | task 0 | prompt eval time =    3345.92 ms /  8192 tokens (    0.41 ms per token,  2448.36 tokens per second)
+0.08.375.587 I slot print_timing: id  0 | task 0 |        eval time =    2046.02 ms /   128 tokens (   16.11 ms per token,    62.07 tokens per second)
+0.08.375.588 I slot print_timing: id  0 | task 0 |       total time =    5391.94 ms /  8320 tokens

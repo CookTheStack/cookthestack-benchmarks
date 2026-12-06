@@ -1,0 +1,16 @@
+test_duplicate_keys (__main__.AnalyzerTests.test_duplicate_keys) ... ok
+test_exclusive (__main__.AnalyzerTests.test_exclusive) ... ok
+test_explanation (__main__.AnalyzerTests.test_explanation) ... ok
+test_incomplete (__main__.AnalyzerTests.test_incomplete) ... ok
+test_leading_whitespace (__main__.AnalyzerTests.test_leading_whitespace) ... ok
+test_missing_ground_truth (__main__.AnalyzerTests.test_missing_ground_truth) ... ok
+test_no_search_past_prefix (__main__.AnalyzerTests.test_no_search_past_prefix) ... ok
+test_trailing_garbage (__main__.AnalyzerTests.test_trailing_garbage) ... ok
+test_wrong_keys (__main__.AnalyzerTests.test_wrong_keys) ... ok
+test_wrong_types (__main__.AnalyzerTests.test_wrong_types) ... ok
+test_wrong_values (__main__.AnalyzerTests.test_wrong_values) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK

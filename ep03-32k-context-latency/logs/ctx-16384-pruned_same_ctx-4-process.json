@@ -1,0 +1,46 @@
+{
+  "pid": 3428,
+  "args": [
+    "runtime\\llama-cuda\\llama-server.exe",
+    "-m",
+    "models/Qwen3-8B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "58852",
+    "-c",
+    "16896",
+    "-np",
+    "1",
+    "-ngl",
+    "99",
+    "--device",
+    "CUDA0",
+    "--fit",
+    "off",
+    "-ctk",
+    "f16",
+    "-ctv",
+    "f16",
+    "-fa",
+    "on",
+    "-b",
+    "128",
+    "-ub",
+    "128",
+    "-lv",
+    "5"
+  ],
+  "exit_code": 1,
+  "teardown": "Terminación del PID propio en Windows",
+  "vram_before": [
+    0,
+    16175,
+    0
+  ],
+  "vram_after": [
+    0,
+    16175,
+    0
+  ]
+}
