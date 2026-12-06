@@ -1,0 +1,33 @@
+{
+  "model": "models/Qwen3-8B-Q4_K_M.gguf",
+  "quant": "Q4_K_M",
+  "model_sha256": "D98CDCBD03E17CE47681435B5150E34C1417F50B5C0019DD560E4882C5745785",
+  "build": "b12868 / 3e23348af",
+  "seed": 42,
+  "targets": [
+    2048,
+    8192,
+    16384,
+    32768
+  ],
+  "native_context": 40960,
+  "margin": 512,
+  "max_tokens": 128,
+  "cases": 5,
+  "variants": [
+    "full",
+    "pruned_same_ctx",
+    "pruned_fit_ctx"
+  ],
+  "batch": 128,
+  "ubatch": 128,
+  "kv": "f16/f16",
+  "flash_attention": "on",
+  "gpu_layers": 99,
+  "gpu_device": "CUDA0",
+  "slots": 1,
+  "context_rounding": 256,
+  "cache": "Proceso nuevo por corrida y cache_prompt=false; verificar timings.cache_n=0",
+  "position": "Longitud del prefijo de IDs compartido antes del código, dividido por IDs enviados",
+  "template": "Ninguna: endpoint /completion con IDs del tokenizador del servidor"
+}
